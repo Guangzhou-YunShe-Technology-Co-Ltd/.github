@@ -3,6 +3,7 @@
 <div align="center">
 
 ![XZPhotos Logo](https://img.shields.io/badge/XZPhotos-航空摄影-blue?style=for-the-badge)
+![Aeroeye Logo](https://img.shields.io/badge/Aeroeye-航空摄影-blue?style=for-the-badge)
 
 **专业的航空摄影作品展示与分享平台**
 
@@ -111,7 +112,7 @@
 - **2025年** - XZPhotos 1.0 版本正式发布
 - **2025年** - XZPhotos 2.0 版本上线（全新UI设计）
 - **2025年** - XZPhotos 3.0 版本UI绘制中
-
+- **2026年** - Aeroeye开始开发并上线
 ---
 
 ## 🎨 设计理念
@@ -154,7 +155,7 @@ XZPhotos 是一个开放的航空摄影社区，我们欢迎：
 
 <div align="center">
 
-**© 2025 广州云摄科技 | Guangzhou Yunshe Technology**
+**© 2024-2026 广州云摄科技 | Guangzhou Yunshe Technology**
 
 *让每一帧飞行瞬间都值得珍藏* ✈️
 
